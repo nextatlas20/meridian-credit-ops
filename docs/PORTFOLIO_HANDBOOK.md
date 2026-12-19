@@ -9,10 +9,11 @@ Snapshot: 2025-09-30. Amounts are USD.
 
 | Product | Open Accounts | Outstanding Principal | Delinquent Principal | Weighted APR |
 | --- | --- | --- | --- | --- |
-| Business Term Loan | 15 | 1,240,000.00 | 310,000.00 | 8.40 |
-| Equipment Finance | 11 | 980,500.00 | 0.00 | 6.10 |
-| Legacy Instalment | 4 | 210,000.00 | 15,000.00 | 9.75 |
-| Revolving Credit | 9 | 540,000.00 | 62,000.00 | 12.20 |
+| Business Term Loan | 12 | 2,401,602.74 | 552,751.25 | 9.01 |
+| Equipment Finance | 9 | 1,239,401.40 | 118,400.00 | 6.94 |
+| Revolving Credit | 9 | 792,000.25 | 237,000.25 | 13.59 |
+| Working Capital Line | 9 | 1,609,200.75 | 649,500.50 | 10.41 |
+| TOTAL | 39 | 6,042,205.14 | 1,557,652.00 | 9.56 |
 
 ## 🌎 Exposure by Region
 
@@ -20,8 +21,11 @@ Snapshot: 2025-09-30. Amounts are USD.
 
 | Region | Open Accounts | Outstanding Principal | Delinquency Rate |
 | --- | --- | --- | --- |
-| APAC | 10 | 1,150,000.00 | 12.00 |
-| EMEA | 9 | 890,000.00 | 8.50 |
+| APAC | 10 | 1,823,450.75 | 28.33 |
+| EMEA | 10 | 1,207,201.50 | 25.94 |
+| LATAM | 8 | 1,038,000.75 | 7.08 |
+| North America | 11 | 1,973,552.14 | 33.16 |
+| TOTAL | 39 | 6,042,205.14 | 25.78 |
 
 ## 🧭 Operating Notes
 
